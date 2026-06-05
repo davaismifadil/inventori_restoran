@@ -23,5 +23,6 @@
             "dest": "/api/index.php"
         }
     ],
+    "outputDirectory": "public",
     "buildCommand": "composer install --no-dev --optimize-autoloader && npm install && npm run build"
 }
