@@ -19,6 +19,7 @@ $app = require_once __DIR__.'/../bootstrap/app.php';
 
 $app->register(Illuminate\Events\EventServiceProvider::class);
 $app->register(Illuminate\Filesystem\FilesystemServiceProvider::class);
+$app->register(Illuminate\Translation\TranslationServiceProvider::class);
 $app->register(Illuminate\View\ViewServiceProvider::class);
 
 $app->handleRequest(Request::capture());
